@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- TODO: Replace with captured hero banner (`assets/hero.webp`) before publishing -->
 <img src="assets/hero.webp" alt="VINTAGE CHIPS Theme for Omarchy 4.6+ Hero Banner" width="100%" />
 
 # VINTAGE CHIPS for Omarchy
@@ -12,14 +11,14 @@
 [![Hyprland](https://img.shields.io/badge/Hyprland-6--Color%20Retro%2045%C2%B0-61bb46?style=for-the-badge&labelColor=e6dcc6)](https://hyprland.org/)
 [![Cursors](https://img.shields.io/badge/Cursors-RetroBeige-9e670e?style=for-the-badge&labelColor=e6dcc6)](#custom-cursor-pack--retrobeige)
 [![License: MIT](https://img.shields.io/badge/License-MIT-7d357e?style=for-the-badge&labelColor=e6dcc6)](LICENSE)
+[![More Themes](https://img.shields.io/badge/Techaeris-Omarchy%20Themes-009ddc?style=for-the-badge&labelColor=e6dcc6)](https://techaeris.com/omarchy-themes-github/)
 
 <br />
 
-### Local Install (Omarchy 4.6+)
+### Quick One-Line Install (Omarchy 4.6+)
 
 ```bash
-./install.sh
-omarchy-theme-set vintage-chips
+omarchy-theme-install https://github.com/techaeris/omarchy-theme-vintage-chips
 ```
 
 </div>
@@ -50,10 +49,34 @@ Built natively on Omarchy 4.6's `colors.toml` template engine—shipping **zero 
 
 ---
 
+## Terminal & Editor Legibility Note (Light Mode)
+
+> **Tip for Translucent Terminals & Editors (Ghostty / Antigravity):**
+> Because **VINTAGE CHIPS** uses a light yellowed-cream (`#e6dcc6`) palette, faint or dimmed text, inline comments, and muted links can look washed out in translucent terminals and editors (such as **Ghostty** or **Antigravity**) when background opacity or blur is enabled over detailed wallpapers. For razor-sharp contrast:
+>
+> 1. **Use opaque terminal/editor backgrounds:** Set `background-opacity = 1.0` in `~/.config/ghostty/config` (or add an opaque Hyprland window rule for Ghostty / Antigravity):
+>    ```ini
+>    # ~/.config/ghostty/config
+>    background-opacity = 1.0
+>    ```
+>    ```ini
+>    # Optional Hyprland window rule (~/.config/hypr/looknfeel.conf)
+>    windowrulev2 = opacity 1.0 1.0, class:^(com\.mitchellh\.ghostty|antigravity)$
+>    ```
+> 2. **Optionally deepen foreground/muted/link tokens:** If you prefer even heavier ink contrast in [`colors.toml`](colors.toml), darken these four keys and re-apply (`omarchy theme set "Vintage Chips"`):
+>    ```toml
+>    foreground = "#12100d"
+>    color7 = "#12100d"
+>    color8 = "#4a4338"
+>    color4 = "#1d466d"
+>    ```
+> 3. **Sharpen editor typography:** Increasing your terminal/editor font weight slightly (e.g., Medium `500`) or disabling translucent background blur in **Antigravity** and other GUI editors makes light-mode text significantly crisper during long coding sessions.
+
+---
+
 ## Desktop Showcase
 
 <div align="center">
-  <!-- TODO: Replace with captured desktop screenshot (`preview.png`) before publishing -->
   <img src="preview.png" alt="VINTAGE CHIPS Desktop Showcase" width="100%" />
   <br />
   <em>Omarchy 4.6 light desktop featuring Hero Plate 01 (<code>01-commodore-amiga-1200.webp</code>), 45° 6-color retro rainbow active window border, themed shell bar, Vintage Chips Fastfetch telemetry, and ANSI palette swatches</em>
@@ -148,7 +171,7 @@ Two custom QML lockscreen presets are included in [`lock-designs/`](lock-designs
 
 | `ClassicMac.qml` — Vintage Beige Frame | `CommodorePrompt.qml` — C64 Blue Window Card |
 | :---: | :---: |
-| <!-- TODO: Capture lockscreen preview -->![ClassicMac Lockscreen Preview](assets/lockscreen-classic-mac.webp) | <!-- TODO: Capture lockscreen preview -->![CommodorePrompt Lockscreen Preview](assets/lockscreen-commodore-prompt.webp) |
+| ![ClassicMac Lockscreen Preview](assets/lockscreen-classic-mac.webp) | ![CommodorePrompt Lockscreen Preview](assets/lockscreen-commodore-prompt.webp) |
 | Minimalist Aged Platinum Beige (`#e6dcc6`) & Warm Putty (`#d8ccb2`) screen frame with crisp Deep Espresso Charcoal clock, tiny 6-color Macintosh rainbow stripe accent, live weather readout, and centered passcode input. | Classic Commodore 64 Blue (`#2b5e8f`) window card framed in Muted Commodore Sky (`#c5d4e2`) floating over the vintage cream desktop wallpaper with authentic `BASIC V2` / `READY.` styling and crisp monospace clock. |
 
 ```bash
@@ -162,7 +185,6 @@ omarchy-shell lock rescanDesigns
 ## Fastfetch Telemetry Layout
 
 <div align="center">
-  <!-- TODO: Capture fastfetch preview (`assets/fastfetch-preview.webp`) before publishing -->
   <img src="assets/fastfetch-preview.webp" alt="VINTAGE CHIPS Fastfetch Preview" width="90%" />
 </div>
 
@@ -179,7 +201,6 @@ fastfetch
 ## Custom ASCII Screensaver
 
 <div align="center">
-  <!-- TODO: Capture screensaver preview (`assets/screensaver-preview.webp`) before publishing -->
   <img src="assets/screensaver-preview.webp" alt="VINTAGE CHIPS Custom ASCII Screensaver Preview" width="88%" />
 </div>
 
@@ -214,10 +235,21 @@ A self-contained [`vencord.theme.css`](vencord.theme.css) theme file (compatible
 
 ---
 
-## Regenerating the 16 Framed Wallpapers
+## Installation
+
+### Option 1: Omarchy CLI (Recommended)
 
 ```bash
-./scripts/adapt-wallpapers.sh "$HOME/Pictures/vintage chips"
+omarchy-theme-install https://github.com/techaeris/omarchy-theme-vintage-chips
+```
+
+### Option 2: Full Local Install (Includes `RetroBeige` Cursors + Visibility Verification, GTK Sync Hook, Lockscreen QML Presets & Strata Palette)
+
+```bash
+git clone https://github.com/techaeris/omarchy-theme-vintage-chips.git
+cd omarchy-theme-vintage-chips
+./install.sh
+omarchy-theme-set vintage-chips
 ```
 
 ---
@@ -226,3 +258,11 @@ A self-contained [`vencord.theme.css`](vencord.theme.css) theme file (compatible
 
 - **Theme Code & Original Overlays ([`LICENSE`](LICENSE)):** Released under the **MIT License**. Covers all theme configurations (`colors.toml`, `shell.toml`, `waybar.css`, `gtk.css`, `btop.theme`, `chromium.theme`, `icons.theme`, `strata.toml`, `vencord.theme.css`), scripts (`install.sh`, `scripts/adapt-wallpapers.sh`, `scripts/generate-wallpapers.py`), hooks (`hooks/60-gtk-css-sync`), the `RetroBeige` dual XCursor/Hyprcursor builder and cursor pack (`cursors/`), Lockscreen Explorer QML presets (`lock-designs/`), Fastfetch layout (`fastfetch/`), custom ASCII screensaver (`screensaver/`), and all original beveled CRT/chassis framing overlays.
 - **Curated Source Artwork / Wallpapers ([`CREDITS.md`](CREDITS.md)):** **The MIT License does NOT apply to the 16 curated vintage computer source photographs and wallpapers** contained inside [`backgrounds/`](backgrounds/). All rights to the original photography and depicted hardware trademarks remain solely with their respective photographers and copyright holders.
+
+---
+
+<div align="center">
+
+Explore more custom Omarchy themes at **[techaeris.com/omarchy-themes-github](https://techaeris.com/omarchy-themes-github/)**
+
+</div>
