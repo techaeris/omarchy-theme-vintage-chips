@@ -1,0 +1,57 @@
+/* Vintage Chips — GTK 3 & GTK 4 Aged Platinum Beige & Commodore Palette */
+@define-color background #e6dcc6;
+@define-color surface #d8ccb2;
+@define-color raised_surface #cbc0a6;
+@define-color light_keycap #efe7d5;
+@define-color selection_sky #c5d4e2;
+@define-color foreground #23201b;
+@define-color bright_foreground #12100d;
+@define-color taupe_muted #6a6255;
+@define-color bezel_border #a3967e;
+@define-color apple_red #b83232;
+@define-color apple_red_bright #d94848;
+@define-color phosphor_green #3d8c30;
+@define-color phosphor_green_bright #55a846;
+@define-color crt_amber #9e670e;
+@define-color crt_amber_bright #b57a18;
+@define-color c64_blue #2b5e8f;
+@define-color c64_blue_bright #3e7cb5;
+@define-color classic_plum #7d357e;
+@define-color retro_teal #1c7c94;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @light_keycap;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@bezel_border, 0.85);
+@define-color card_bg_color @light_keycap;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @light_keycap;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @background;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @c64_blue;
+@define-color accent_fg_color @light_keycap;
+@define-color accent_color @c64_blue;
+@define-color destructive_bg_color @apple_red;
+@define-color destructive_fg_color @light_keycap;
+@define-color success_bg_color @phosphor_green;
+@define-color success_fg_color @light_keycap;
+@define-color warning_bg_color @crt_amber;
+@define-color warning_fg_color @light_keycap;
+@define-color error_bg_color @apple_red;
+@define-color error_fg_color @light_keycap;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @light_keycap;
+@define-color theme_selected_bg_color @selection_sky;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @taupe_muted;
+@define-color borders alpha(@bezel_border, 0.85);

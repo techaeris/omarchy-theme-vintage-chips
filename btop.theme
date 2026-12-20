@@ -1,0 +1,98 @@
+# Vintage Chips — btop Light Theme
+# Aged Platinum Beige (#e6dcc6), Warm Putty Plastic (#d8ccb2), Bezel Shadow Gray (#cbc0a6),
+# Muted Commodore Sky (#c5d4e2), Deep Espresso Charcoal (#23201b), CRT Ink Black (#12100d),
+# and classic Apple / Commodore 64 accents (Red, Green, Amber, Blue, Plum, Teal).
+
+# Main background
+theme[main_bg]="#e6dcc6"
+
+# Main text color
+theme[main_fg]="#23201b"
+
+# Title color for boxes
+theme[title]="#12100d"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#2b5e8f"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#c5d4e2"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#12100d"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6a6255"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#23201b"
+
+# Background color of the percentage meters
+theme[meter_bg]="#cbc0a6"
+
+# Misc colors for processes box
+theme[proc_misc]="#7d357e"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#2b5e8f"
+theme[mem_box]="#3d8c30"
+theme[net_box]="#7d357e"
+theme[proc_box]="#9e670e"
+
+# Box divider line and small boxes line color
+theme[div_line]="#a3967e"
+
+# Temperature graph color (Retro Teal -> Warm CRT Amber -> Classic Apple Red)
+theme[temp_start]="#1c7c94"
+theme[temp_mid]="#9e670e"
+theme[temp_end]="#b83232"
+
+# CPU graph colors (Commodore Blue -> Classic Plum -> Classic Apple Red)
+theme[cpu_start]="#2b5e8f"
+theme[cpu_mid]="#7d357e"
+theme[cpu_end]="#b83232"
+
+# Mem/Disk free meter (Phosphor Green -> Retro Teal -> Commodore Blue)
+theme[free_start]="#3d8c30"
+theme[free_mid]="#1c7c94"
+theme[free_end]="#2b5e8f"
+
+# Mem/Disk cached meter (Commodore Blue -> Bright Blue -> Retro Teal)
+theme[cached_start]="#2b5e8f"
+theme[cached_mid]="#3e7cb5"
+theme[cached_end]="#1c7c94"
+
+# Mem/Disk available meter (Retro Teal -> Phosphor Green -> Warm CRT Amber)
+theme[available_start]="#1c7c94"
+theme[available_mid]="#3d8c30"
+theme[available_end]="#9e670e"
+
+# Mem/Disk used meter (Warm CRT Amber -> Classic Plum -> Classic Apple Red)
+theme[used_start]="#9e670e"
+theme[used_mid]="#7d357e"
+theme[used_end]="#b83232"
+
+# Download graph colors (Retro Teal -> Commodore Blue -> Phosphor Green)
+theme[download_start]="#1c7c94"
+theme[download_mid]="#2b5e8f"
+theme[download_end]="#3d8c30"
+
+# Upload graph colors (Commodore Blue -> Classic Plum -> Warm CRT Amber)
+theme[upload_start]="#2b5e8f"
+theme[upload_mid]="#7d357e"
+theme[upload_end]="#9e670e"
+
+# Process box color gradient
+theme[process_start]="#2b5e8f"
+theme[process_mid]="#7d357e"
+theme[process_end]="#b83232"
+
+# Graph gradient colors (Platinum Beige -> Classic Apple/Commodore Spectrum)
+theme[gradient_color_0]="#d8ccb2"
+theme[gradient_color_1]="#c5d4e2"
+theme[gradient_color_2]="#1c7c94"
+theme[gradient_color_3]="#2b5e8f"
+theme[gradient_color_4]="#3d8c30"
+theme[gradient_color_5]="#9e670e"
+theme[gradient_color_6]="#7d357e"
+theme[gradient_color_7]="#b83232"

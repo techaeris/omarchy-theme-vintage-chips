@@ -1,0 +1,128 @@
+# Vintage Chips — Omarchy 4.6 Light Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Aged Platinum Beige (#e6dcc6) & Warm Putty Plastic (#d8ccb2) surfaces,
+# Deep Espresso Charcoal (#23201b) & CRT Ink Black (#12100d) typography,
+# Muted Commodore Sky (#c5d4e2) selection, Bezel Shadow Gray (#cbc0a6) raised borders,
+# and Classic 6-Color Macintosh/Commodore rainbow active borders.
+
+[bar]
+background       = "#e6dcc6"
+background-alpha = 0.95
+text             = "#23201b"
+active           = "#2b5e8f"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(61bb46ee) rgba(fdb827ee) rgba(f5821fee) rgba(e03a3eee) rgba(963d97ee) rgba(009ddcee) 45deg"
+active-border-foreground = "rgba(2b5e8fee) rgba(b57a18ee) rgba(61bb46ee) 45deg"
+
+[controls]
+normal-color        = "#23201b"
+normal-fill-alpha   = 0.06
+normal-border       = "#a3967e"
+normal-border-width = 1
+normal-border-alpha = 0.72
+
+hover-cursor-color        = "#12100d"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#2b5e8f"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.80
+
+focus-color        = "#2b5e8f"
+focus-fill-alpha   = 0.14
+focus-border       = "#2b5e8f"
+focus-border-width = 1
+focus-border-alpha = 0.88
+
+selected-color        = "#c5d4e2"
+selected-fill-alpha   = 0.92
+selected-border       = "#2b5e8f"
+selected-border-width = 1
+selected-border-alpha = 0.90
+
+pressed-fill-alpha   = 0.24
+selection-fill-alpha = 0.58
+
+[popups]
+background       = "#d8ccb2"
+background-alpha = 0.97
+text             = "#23201b"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#efe7d5"
+background-alpha = 0.98
+text             = "#12100d"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#d8ccb2"
+background-alpha = 0.97
+text             = "#23201b"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#2b5e8f"
+
+[launcher]
+background                = "#e6dcc6"
+background-alpha          = 0.97
+text                      = "#23201b"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#23201b"
+scrim-alpha               = 0.42
+selected-background       = "#c5d4e2"
+selected-background-alpha = 0.94
+selected-text             = "#12100d"
+selected-border           = "#2b5e8f"
+selected-border-alpha     = 0.90
+
+[menu]
+background                = "#e6dcc6"
+background-alpha          = 0.97
+text                      = "#23201b"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#23201b"
+scrim-alpha               = 0.42
+selected-background       = "#c5d4e2"
+selected-background-alpha = 0.94
+selected-text             = "#12100d"
+selected-border           = "#b57a18"
+selected-border-alpha     = 0.88
+
+[polkit]
+background       = "#d8ccb2"
+background-alpha = 0.98
+text             = "#23201b"
+text-error       = "#b83232"
+border           = "hyprland.active-border"
+border-error     = "#b83232"
+border-alpha     = 1.0
+scrim            = "#23201b"
+scrim-alpha      = 0.48
+accent           = "#2b5e8f"
+
+[lock]
+background       = "#e6dcc6"
+background-alpha = 0.90
+text             = "#12100d"
+placeholder      = "#6a6255"
+text-error       = "#b83232"
+border           = "rgba(2b5e8fee) rgba(b57a18ee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#b83232"
+border-alpha     = 1.0
+selection        = "#2b5e8f"
+selection-alpha  = 0.35
+
+[image-picker]
+text                    = "#23201b"
+selected-border         = "#2b5e8f"
+selected-border-alpha   = 1.0
+unselected-border       = "#cbc0a6"
+unselected-border-alpha = 0.80

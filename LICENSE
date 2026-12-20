@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2026 Techaeris
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Artwork Attribution & Exclusion Notice:
+This MIT License covers all original theme configurations (`colors.toml`,
+`shell.toml`, `waybar.css`, `gtk.css`, `btop.theme`, `chromium.theme`,
+`icons.theme`, `strata.toml`, `vencord.theme.css`), scripts (`install.sh`,
+`scripts/adapt-wallpapers.sh`, `scripts/generate-wallpapers.py`), hooks
+(`hooks/60-gtk-css-sync`), the `RetroBeige` dual XCursor/Hyprcursor builder
+and cursor pack (`cursors/`), Lockscreen Explorer QML presets (`lock-designs/`),
+Fastfetch layout (`fastfetch/`), custom ASCII screensaver (`screensaver/`),
+and all original beveled CRT/chassis framing overlays and line-art emblems.
+
+The MIT License does NOT apply to the 16 curated vintage computer source
+photographs and wallpapers contained inside `backgrounds/`. All rights to the
+original source photography and depicted hardware trademarks remain solely with
+their respective photographers and copyright holders (see `CREDITS.md`).

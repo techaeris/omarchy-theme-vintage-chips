@@ -1,0 +1,77 @@
+# Vintage Chips (`vintage-chips`) — Omarchy 4.6+ Light Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine
+# Surfaces: Aged Platinum Beige (#e6dcc6), Warm Putty Plastic (#d8ccb2),
+#           Bezel Shadow Gray (#cbc0a6), Muted Commodore Sky (#c5d4e2)
+# Typography: Deep Espresso Charcoal (#23201b), CRT Ink Black (#12100d),
+#             Faded Keycap Taupe (#6a6255)
+# Accents: Classic Apple / Commodore 64 Spectrum — Apple Red (#b83232 / #d94848),
+#          Phosphor Green (#3d8c30 / #55a846), Warm CRT Amber (#9e670e / #b57a18),
+#          Commodore 64 Blue (#2b5e8f / #3e7cb5), Classic Plum (#7d357e / #9c4b9e),
+#          Retro Teal (#1c7c94 / #2c9ab8)
+
+mode = "light"
+
+# Core Accents & Surfaces
+accent = "#2b5e8f"
+accent_secondary = "#9e670e"
+cursor = "#2b5e8f"
+selection = "#c5d4e2"
+selection_background = "#c5d4e2"
+selection_foreground = "#12100d"
+muted = "#6a6255"
+
+# Boot Splash & Login Accents
+splash_accent = "#2b5e8f"
+splash_foreground = "#23201b"
+
+# Backgrounds (Aged Platinum Beige, Warm Putty Plastic & Bezel Shadow Gray)
+background = "#e6dcc6"
+dark_surface = "#d8ccb2"
+dark_background = "#d8ccb2"
+darker_background = "#cbc0a6"
+lighter_background = "#efe7d5"
+
+# Foregrounds (Deep Espresso Charcoal, CRT Ink Black & Faded Keycap Taupe)
+foreground = "#23201b"
+dark_foreground = "#6a6255"
+light_foreground = "#3c372e"
+bright_foreground = "#12100d"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Classic 6-Color Retro Stripe 45deg)
+hyprland_active_border = "rgba(61bb46ee) rgba(fdb827ee) rgba(f5821fee) rgba(e03a3eee) rgba(963d97ee) rgba(009ddcee) 45deg"
+hyprland_inactive_border = "rgba(cbc0a6cc)"
+
+# Semantic Colors (Vintage Macintosh & Commodore 64 Palette — validated on #e6dcc6)
+red = "#b83232"
+green = "#3d8c30"
+yellow = "#9e670e"
+orange = "#c25e14"
+blue = "#2b5e8f"
+magenta = "#7d357e"
+cyan = "#1c7c94"
+brown = "#7a5230"
+
+bright_red = "#d94848"
+bright_green = "#55a846"
+bright_yellow = "#b57a18"
+bright_blue = "#3e7cb5"
+bright_magenta = "#9c4b9e"
+bright_cyan = "#2c9ab8"
+
+# Standard 16-Color ANSI Palette (Vintage Chips Specification)
+color0 = "#e6dcc6"
+color1 = "#b83232"
+color2 = "#3d8c30"
+color3 = "#9e670e"
+color4 = "#2b5e8f"
+color5 = "#7d357e"
+color6 = "#1c7c94"
+color7 = "#23201b"
+color8 = "#cbc0a6"
+color9 = "#d94848"
+color10 = "#55a846"
+color11 = "#b57a18"
+color12 = "#3e7cb5"
+color13 = "#9c4b9e"
+color14 = "#2c9ab8"
+color15 = "#12100d"

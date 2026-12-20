@@ -1,0 +1,21 @@
+# Vintage Chips — Custom Strata File Manager Light Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Vintage Chips" in Strata's Your Themes library.
+
+[[themes]]
+id = "vintage-chips"
+name = "Vintage Chips"
+background = "#e6dcc6"
+surface = "#d8ccb2"
+text = "#23201b"
+accent = "#2b5e8f"
+danger = "#b83232"
+muted = "#cbc0a6"
+highlight = "#c5d4e2"
+border = "#a3967e"
+dim_text = "#6a6255"
+syntax_keyword = "#7d357e"
+syntax_string = "#3d8c30"
+syntax_constant = "#9e670e"
+syntax_type = "#1c7c94"
+syntax_preprocessor = "#2b5e8f"

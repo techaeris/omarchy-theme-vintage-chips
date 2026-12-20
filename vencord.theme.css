@@ -1,0 +1,421 @@
+/**
+ * @name Vintage Chips
+ * @description Aged platinum beige, warm putty plastic & classic Macintosh/Commodore 64 light Discord theme matching the Vintage Chips Omarchy 4.6+ theme.
+ * @author Techaeris
+ * @version 1.0.0
+ * @source https://github.com/techaeris/omarchy-theme-vintage-chips
+ * @website https://techaeris.com/omarchy-themes-github/
+ */
+
+/* ============================================================================
+ * Vintage Chips — Self-Contained Omarchy Light Theme for Vencord / Vesktop / BetterDiscord
+ * Palette Source: colors.toml & shell.toml (Mode: Light, Zero External @import)
+ * ============================================================================ */
+
+:root,
+.theme-light,
+.theme-dark,
+.visual-refresh,
+.visual-refresh.theme-light,
+.visual-refresh.theme-dark {
+  color-scheme: light;
+
+  /* ── Omarchy Vintage Chips Palette Reference Tokens ────────────────────── */
+  --omarchy-bg-primary: #e6dcc6;
+  --omarchy-bg-secondary: #d8ccb2;
+  --omarchy-bg-tertiary: #cbc0a6;
+  --omarchy-bg-floating: #efe7d5;
+  --omarchy-bg-selection: #c5d4e2;
+
+  --omarchy-text-normal: #23201b;
+  --omarchy-text-bright: #12100d;
+  --omarchy-text-muted: #6a6255;
+  --omarchy-text-channels: #595043;
+
+  --omarchy-accent: #2b5e8f;
+  --omarchy-accent-hover: #3e7cb5;
+  --omarchy-accent-active: #1f486f;
+  --omarchy-accent-secondary: #9e670e;
+  --omarchy-accent-text: #efe7d5;
+
+  --omarchy-positive: #3d8c30;
+  --omarchy-warning: #9e670e;
+  --omarchy-danger: #b83232;
+
+  --omarchy-ansi-blue: #2b5e8f;
+  --omarchy-ansi-magenta: #7d357e;
+  --omarchy-ansi-cyan: #1c7c94;
+
+  --omarchy-retro-rainbow: linear-gradient(
+    90deg,
+    #61bb46 0%,
+    #fdb827 20%,
+    #f5821f 40%,
+    #e03a3e 60%,
+    #963d97 80%,
+    #009ddc 100%
+  );
+
+  --omarchy-border-subtle: rgba(111, 101, 84, 0.22);
+  --omarchy-border-normal: rgba(111, 101, 84, 0.42);
+  --omarchy-border-strong: rgba(43, 94, 143, 0.58);
+
+  /* ── Surfaces & Backgrounds (Classic + Visual Refresh Light Mode) ──────── */
+  --background-primary: #e6dcc6;
+  --bg-base-primary: #e6dcc6;
+  --background-base-low: #e6dcc6;
+  --chat-background-default: #e6dcc6;
+  --bg-overlay-chat: #e6dcc6;
+  --bg-overlay-home: #e6dcc6;
+  --home-background: #e6dcc6;
+
+  --background-secondary: #d8ccb2;
+  --background-secondary-alt: #d8ccb2;
+  --bg-base-secondary: #d8ccb2;
+  --background-base-lower: #d8ccb2;
+  --bg-overlay-2: #d8ccb2;
+  --bg-overlay-app-frame: #d8ccb2;
+
+  --background-tertiary: #cbc0a6;
+  --bg-base-tertiary: #cbc0a6;
+  --background-base-lowest: #cbc0a6;
+  --bg-overlay-3: #cbc0a6;
+  --bg-mod-faint: rgba(203, 192, 166, 0.42);
+  --bg-mod-subtle: rgba(203, 192, 166, 0.68);
+  --bg-mod-normal: rgba(203, 192, 166, 0.88);
+  --bg-mod-strong: #cbc0a6;
+
+  --background-floating: #efe7d5;
+  --bg-surface-raised: #efe7d5;
+  --bg-surface-overlay: #efe7d5;
+  --bg-overlay-floating: #efe7d5;
+  --background-surface-high: #efe7d5;
+  --background-surface-higher: #f4eee0;
+  --background-surface-highest: #f8f3e8;
+  --background-nested-floating: #d8ccb2;
+  --background-accent: #c5d4e2;
+
+  --modal-background: #efe7d5;
+  --modal-footer-background: #d8ccb2;
+  --card-primary-bg: #efe7d5;
+  --card-secondary-bg: #d8ccb2;
+  --autocomplete-bg: #efe7d5;
+
+  --channeltextarea-background: #efe7d5;
+  --input-background: #efe7d5;
+  --input-border: rgba(111, 101, 84, 0.42);
+  --search-popout-option-fade: linear-gradient(90deg, transparent, #efe7d5 80%);
+  --search-popout-option-fade-hover: linear-gradient(90deg, transparent, #c5d4e2 80%);
+
+  /* ── Interactive Modifiers & Message Highlights ────────────────────────── */
+  --background-modifier-hover: rgba(35, 32, 27, 0.06);
+  --background-modifier-active: rgba(35, 32, 27, 0.11);
+  --background-modifier-selected: rgba(197, 212, 226, 0.88);
+  --background-modifier-accent: rgba(43, 94, 143, 0.14);
+
+  --background-message-hover: rgba(35, 32, 27, 0.04);
+  --background-mentioned: rgba(197, 212, 226, 0.56);
+  --background-mentioned-hover: rgba(197, 212, 226, 0.78);
+  --background-message-highlight: rgba(197, 212, 226, 0.52);
+  --background-message-highlight-hover: rgba(197, 212, 226, 0.76);
+  --background-message-automod: rgba(184, 50, 50, 0.12);
+  --background-message-automod-hover: rgba(184, 50, 50, 0.20);
+
+  /* ── Typography & Icons (High-Contrast Dark Espresso on Light Beige) ───── */
+  --text-normal: #23201b;
+  --text-default: #23201b;
+  --text-primary: #23201b;
+
+  --header-primary: #12100d;
+  --text-strong: #12100d;
+
+  --header-secondary: #595043;
+  --text-secondary: #595043;
+
+  --text-muted: #6a6255;
+  --text-tertiary: #6a6255;
+  --channels-default: #595043;
+  --channel-icon: #6a6255;
+  --channel-text-area-placeholder: #6a6255;
+  --textbox-markdown-syntax: #6a6255;
+
+  --interactive-normal: #23201b;
+  --interactive-hover: #12100d;
+  --interactive-active: #12100d;
+  --interactive-muted: #6a6255;
+
+  --icon-primary: #12100d;
+  --icon-secondary: #23201b;
+  --icon-tertiary: #6a6255;
+  --icon-muted: #6a6255;
+
+  /* ── Brand Accent, Links & Mentions ────────────────────────────────────── */
+  --brand-experiment: #2b5e8f;
+  --brand-experiment-500: #2b5e8f;
+  --brand-experiment-560: #3e7cb5;
+  --brand-experiment-600: #1f486f;
+  --brand-500: #2b5e8f;
+  --brand-560: #3e7cb5;
+  --brand-600: #1f486f;
+  --brand-experiment-10a: rgba(43, 94, 143, 0.10);
+  --brand-experiment-15a: rgba(43, 94, 143, 0.15);
+  --brand-experiment-20a: rgba(43, 94, 143, 0.20);
+  --brand-experiment-25a: rgba(43, 94, 143, 0.25);
+  --brand-experiment-30a: rgba(43, 94, 143, 0.30);
+
+  --text-link: #2b5e8f;
+  --text-link-low-saturation: #1c7c94;
+  --text-brand: #2b5e8f;
+  --control-brand-foreground: #2b5e8f;
+  --control-brand-foreground-new: #2b5e8f;
+  --focus-primary: #2b5e8f;
+
+  --mention-foreground: #2b5e8f;
+  --mention-background: rgba(197, 212, 226, 0.72);
+
+  --button-filled-brand-background: #2b5e8f;
+  --button-filled-brand-background-hover: #3e7cb5;
+  --button-filled-brand-background-active: #1f486f;
+  --button-filled-brand-text: #efe7d5;
+
+  --button-secondary-background: #cbc0a6;
+  --button-secondary-background-hover: #c5d4e2;
+  --button-secondary-background-active: #b8c9d9;
+
+  /* ── Semantic Status Colors (Online / Idle / DND) ──────────────────────── */
+  --status-positive: #3d8c30;
+  --status-positive-background: #3d8c30;
+  --status-positive-text: #efe7d5;
+  --text-positive: #3d8c30;
+  --info-positive-foreground: #3d8c30;
+  --info-positive-background: rgba(61, 140, 48, 0.14);
+
+  --status-warning: #9e670e;
+  --status-warning-background: #9e670e;
+  --status-warning-text: #efe7d5;
+  --text-warning: #8f5f0e;
+  --info-warning-foreground: #8f5f0e;
+  --info-warning-background: rgba(181, 122, 24, 0.15);
+
+  --status-danger: #b83232;
+  --status-danger-background: #b83232;
+  --status-danger-text: #efe7d5;
+  --text-danger: #b83232;
+  --info-danger-foreground: #b83232;
+  --info-danger-background: rgba(184, 50, 50, 0.14);
+  --button-danger-background: #b83232;
+  --button-danger-background-hover: #d94848;
+
+  /* ── Borders & Scrollbars ──────────────────────────────────────────────── */
+  --border-faint: rgba(111, 101, 84, 0.18);
+  --border-subtle: rgba(111, 101, 84, 0.24);
+  --border-normal: rgba(111, 101, 84, 0.42);
+  --border-strong: rgba(43, 94, 143, 0.56);
+
+  --scrollbar-thin-thumb: #a3967e;
+  --scrollbar-thin-track: transparent;
+  --scrollbar-auto-thumb: #a3967e;
+  --scrollbar-auto-track: #d8ccb2;
+  --scrollbar-auto-scrollbar-color-thumb: #a3967e;
+  --scrollbar-auto-scrollbar-color-track: #d8ccb2;
+}
+
+/* ============================================================================
+ * Vintage Chips UI Polish — Beveled Rails, Retro Code Blocks & Focus Rings
+ * ============================================================================ */
+
+::selection {
+  background-color: var(--omarchy-bg-selection);
+  color: var(--omarchy-text-bright);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #a3967e;
+  border: 2px solid transparent;
+  border-radius: 6px;
+  background-clip: padding-box;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--omarchy-accent);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+
+/* Message Hover & Commodore Sky Mention Rail */
+[class*="message_"]:hover {
+  background-color: var(--background-message-hover);
+}
+
+[class*="mentioned_"] {
+  background-color: var(--background-mentioned) !important;
+  border-left: 3px solid var(--omarchy-accent);
+}
+
+[class*="mentioned_"]:hover {
+  background-color: var(--background-mentioned-hover) !important;
+}
+
+[class*="mentioned_"]::before {
+  background-color: var(--omarchy-accent) !important;
+}
+
+.mention,
+[class*="mention_"] {
+  color: var(--omarchy-accent);
+  background-color: rgba(197, 212, 226, 0.72);
+  border-radius: 4px;
+  padding: 0 4px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.mention:hover,
+[class*="mention_"]:hover {
+  color: var(--omarchy-accent-text);
+  background-color: var(--omarchy-accent);
+}
+
+/* Active Channel Rail & Unread Indicators */
+[class*="modeSelected_"] [class*="link_"],
+[class*="modeSelected_"]:hover [class*="link_"] {
+  background-color: var(--background-modifier-selected);
+  border-radius: 0 6px 6px 0;
+  box-shadow: inset 3px 0 0 var(--omarchy-accent);
+}
+
+[class*="modeSelected_"] [class*="name_"],
+[class*="modeSelected_"] [class*="icon_"] {
+  color: var(--omarchy-text-bright);
+}
+
+[class*="unread_"][class*="unreadRelevant_"],
+[class*="pill_"] span {
+  background-color: var(--omarchy-accent);
+  border-radius: 0 4px 4px 0;
+}
+
+/* Code Blocks & Inline Code (Warm Ivory Paper with Espresso Text) */
+[class*="markup_"] pre {
+  background-color: #efe7d5;
+  border: 1px solid var(--omarchy-border-normal);
+  border-left: 3px solid var(--omarchy-accent);
+  border-radius: 6px;
+}
+
+[class*="markup_"] code,
+code.inline,
+.hljs {
+  background-color: #efe7d5;
+  color: var(--omarchy-text-normal);
+  border: 1px solid var(--omarchy-border-subtle);
+  border-radius: 4px;
+}
+
+[class*="markup_"] pre code,
+[class*="markup_"] pre .hljs {
+  border: none;
+  background-color: transparent;
+}
+
+.hljs-comment,
+.hljs-quote {
+  color: var(--omarchy-text-muted);
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst {
+  color: var(--omarchy-ansi-magenta);
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-regexp {
+  color: var(--omarchy-positive);
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-type,
+.hljs-built_in {
+  color: var(--omarchy-warning);
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-function,
+.hljs-name {
+  color: var(--omarchy-ansi-blue);
+}
+
+.hljs-attr,
+.hljs-attribute,
+.hljs-variable,
+.hljs-template-variable {
+  color: var(--omarchy-ansi-cyan);
+}
+
+.hljs-deletion,
+.hljs-meta {
+  color: var(--omarchy-danger);
+}
+
+/* Chat Input Bar, Search Box & Commodore Focus Rings */
+[class*="channelTextArea_"] [class*="scrollableContainer_"] {
+  background-color: var(--channeltextarea-background);
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 6px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+[class*="channelTextArea_"] [class*="scrollableContainer_"]:focus-within {
+  border-color: var(--omarchy-accent);
+  box-shadow: 0 0 0 1px rgba(43, 94, 143, 0.38);
+}
+
+[class*="searchBar_"],
+[class*="inputDefault_"] {
+  background-color: var(--input-background);
+  border: 1px solid var(--omarchy-border-normal);
+  border-radius: 5px;
+  color: var(--omarchy-text-normal);
+}
+
+[class*="searchBar_"]:focus-within,
+[class*="inputDefault_"]:focus {
+  border-color: var(--omarchy-accent);
+}
+
+/* Brand Button Contrast */
+[class*="lookFilled_"][class*="colorBrand_"],
+[class*="lookFilled_"][class*="colorBrandNew_"] {
+  background-color: var(--omarchy-accent);
+  color: var(--omarchy-accent-text);
+  border-radius: 5px;
+}
+
+[class*="lookFilled_"][class*="colorBrand_"]:hover,
+[class*="lookFilled_"][class*="colorBrandNew_"]:hover {
+  background-color: var(--omarchy-accent-hover);
+  color: var(--omarchy-accent-text);
+}
+
+/* Floating Cards, Popouts, Context Menus & Modals with Retro Rainbow Top Accent */
+[class*="menu_"],
+[class*="userPopoutOuter_"],
+[class*="root_"][role="dialog"] {
+  background-color: var(--background-floating);
+  border: 1px solid var(--omarchy-border-normal);
+  border-top: 3px solid transparent;
+  border-image: var(--omarchy-retro-rainbow) 1 0 0 0;
+  box-shadow: 0 8px 24px rgba(35, 32, 27, 0.18);
+}

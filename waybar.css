@@ -1,0 +1,19 @@
+/* Vintage Chips — Waybar Light Palette */
+@define-color background #e6dcc6;
+@define-color surface #d8ccb2;
+@define-color raised_surface #cbc0a6;
+@define-color foreground #23201b;
+@define-color bright_foreground #12100d;
+@define-color accent #2b5e8f;
+@define-color accent_bright #3e7cb5;
+@define-color accent_secondary #9e670e;
+@define-color retro_red #b83232;
+@define-color retro_green #3d8c30;
+@define-color retro_amber #9e670e;
+@define-color retro_blue #2b5e8f;
+@define-color retro_plum #7d357e;
+@define-color retro_teal #1c7c94;
+@define-color selection #c5d4e2;
+@define-color muted #6a6255;
+@define-color critical #b83232;
+@define-color border #a3967e;
