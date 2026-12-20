@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Regenerate all 16 framed 2880x1800 (16:10) WebP wallpapers for
+# Regenerate all 16 aged Polaroid framed 2880x1800 (16:10) WebP wallpapers for
 # "VINTAGE CHIPS" (`vintage-chips`) from curated source art.
 #
 # Usage:
@@ -25,11 +25,11 @@ if [[ ! -d "$SOURCE_DIR" ]]; then
 fi
 
 if ! command -v rsvg-convert >/dev/null 2>&1; then
-  echo "Error: rsvg-convert (librsvg) is required to render the vector bezel & emblem overlays." >&2
+  echo "Error: rsvg-convert (librsvg) is required to render the vector desk & Polaroid overlays." >&2
   exit 1
 fi
 
-echo "==> Adapting 16 VINTAGE CHIPS plates into 2880x1800 WebP..."
+echo "==> Adapting 16 VINTAGE CHIPS aged Polaroid plates into 2880x1800 WebP..."
 echo "    Source:    $SOURCE_DIR"
 echo "    Output:    $OUTPUT_DIR"
 echo "    Watermark: $WATERMARK_TEXT"
