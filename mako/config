@@ -1,0 +1,53 @@
+# Vintage Chips — Mako Notification Theme
+# Surface (#EFE7D5), Base (#E6DCC6), Foreground (#23201B),
+# Border (#CBC0A6), Muted (#6A6255), Accent (#2B5E8F / #B83232)
+
+# Typography & Layout
+font=JetBrainsMono Nerd Font 10.5
+anchor=top-right
+layer=overlay
+width=360
+height=140
+margin=12
+padding=14,16
+max-visible=5
+sort=-time
+markup=1
+actions=1
+icons=1
+max-icon-size=40
+format=<b>%s</b>\n%b
+
+# Surface, Sharp Geometry & Primary Accent Border
+background-color=#EFE7D5EE
+text-color=#23201B
+border-size=1
+border-color=#2B5E8F
+border-radius=0
+progress-color=over #2B5E8F44
+
+# Sensible Timeouts
+default-timeout=5000
+ignore-timeout=0
+
+[urgency=low]
+background-color=#EFE7D5E6
+text-color=#6A6255
+border-color=#CBC0A6
+border-size=1
+default-timeout=3500
+
+[urgency=normal]
+background-color=#EFE7D5EE
+text-color=#23201B
+border-color=#2B5E8F
+border-size=1
+default-timeout=5000
+
+[urgency=high]
+background-color=#E6DCC6F5
+text-color=#23201B
+border-color=#B83232
+border-size=3
+default-timeout=0
+ignore-timeout=1

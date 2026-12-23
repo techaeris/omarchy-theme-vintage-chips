@@ -1,0 +1,87 @@
+# Vintage Chips — btop Telemetry Theme
+# Base (#E6DCC6 / #EFE7D5), Frame (#CBC0A6), Foreground (#23201B),
+# Muted (#6A6255) -> Foreground (#23201B) -> Accent (#2B5E8F / #B83232) gradients.
+
+# Main background
+theme[main_bg]="#E6DCC6"
+
+# Main text color
+theme[main_fg]="#23201B"
+
+# Title color for boxes
+theme[title]="#12100D"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#2B5E8F"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#C5D4E2"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#12100D"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6A6255"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#23201B"
+
+# Background color of the percentage meters
+theme[meter_bg]="#D8CCB2"
+
+# Misc colors for processes box including mini cpu graphs and details text
+theme[proc_misc]="#B83232"
+
+# CPU, Memory/Disk, Network, Proc box outline colors
+theme[cpu_box]="#CBC0A6"
+theme[mem_box]="#CBC0A6"
+theme[net_box]="#CBC0A6"
+theme[proc_box]="#CBC0A6"
+
+# Box divider line and small boxes line color
+theme[div_line]="#CBC0A6"
+
+# Temperature / GPU thermal graph colors
+theme[temp_start]="#6A6255"
+theme[temp_mid]="#23201B"
+theme[temp_end]="#B83232"
+
+# CPU / GPU utilization graph colors
+theme[cpu_start]="#6A6255"
+theme[cpu_mid]="#23201B"
+theme[cpu_end]="#2B5E8F"
+
+# Mem/Disk free meter
+theme[free_start]="#CBC0A6"
+theme[free_mid]="#6A6255"
+theme[free_end]="#23201B"
+
+# Mem/Disk cached meter
+theme[cached_start]="#6A6255"
+theme[cached_mid]="#23201B"
+theme[cached_end]="#2B5E8F"
+
+# Mem/Disk available meter
+theme[available_start]="#6A6255"
+theme[available_mid]="#23201B"
+theme[available_end]="#2B5E8F"
+
+# Mem/Disk used meter
+theme[used_start]="#6A6255"
+theme[used_mid]="#23201B"
+theme[used_end]="#B83232"
+
+# Download graph colors
+theme[download_start]="#6A6255"
+theme[download_mid]="#23201B"
+theme[download_end]="#2B5E8F"
+
+# Upload graph colors
+theme[upload_start]="#6A6255"
+theme[upload_mid]="#23201B"
+theme[upload_end]="#B83232"
+
+# Process box color gradient
+theme[process_start]="#6A6255"
+theme[process_mid]="#23201B"
+theme[process_end]="#2B5E8F"
